@@ -19,6 +19,9 @@ Conventions de nommage, d’architecture et bonnes pratiques de développement.
 ### [Branches Git](Gestion-des-branches-Git)
 Structure des branches, stratégie de développement et bonnes pratiques Git.
 
+### [Plan de test](Plan-de-test)
+Décrit les scénarios de test pour valider les principales fonctionnalités
+
 ---
 
 ## Technologies utilisées
