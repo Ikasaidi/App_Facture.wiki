@@ -39,3 +39,5 @@ Cette étape nous permet d'assurer la **qualité du code**, la **stabilité du p
 - Ne jamais valider une PR qu’on n’a pas lue.
 
 ---
+
+> Certains merges ont été faits sans PR. 
