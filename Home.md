@@ -11,13 +11,13 @@ Il s'agit d'une application de facturation pour salon de coiffure développée e
 Critères à remplir pour qu’une tâche soit considérée comme terminée.
 
 ### [Revue de code (Code Review)](Revue-de-code)
-Lignes directrices pour valider une Pull Request dans le cadre du projet.
+Conditions pour valider un Pull Request.
 
 ### [Style de code](Style-de-code)
-Conventions de nommage, d’architecture et bonnes pratiques de développement.
+Conventions de nommage, d’architecture pour le développement.
 
 ### [Branches Git](Gestion-des-branches-Git)
-Structure des branches, stratégie de développement et bonnes pratiques Git.
+Structure des branches, stratégie de développement.
 
 ### [Plan de test](Plan-de-test)
 Décrit les scénarios de test pour valider les principales fonctionnalités
