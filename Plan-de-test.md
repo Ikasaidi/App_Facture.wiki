@@ -45,6 +45,6 @@ Ce document décrit les scénarios de test que notre équipe a utilisés pour va
 ## 📌 Remarques
 
 - Les tests ont été effectués manuellement par les membres de l’équipe.
-- Pour le moment, aucun test unitaire automatisé n’a été mis en place.
+- Les tests unitaires ont également été effectués.
 
 ---
