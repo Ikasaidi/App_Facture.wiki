@@ -12,7 +12,6 @@ Voici l'organisation actuelle de notre dépôt Git pour le projet **App_Facture*
 | `dev.ikram`     | Branche personnelle – Ikram       |
 | `dev.yislaine`  | Branche personnelle – Yislaine    |
 | `devKevin`      | Branche personnelle – Kevin       |
-| `dev.Kevin`     | Branche personnelle – Kevin       |
 | `devChadi`      | Branche personnelle – Chadi       |
 | `dev`           | Branche de développement générale |
 
